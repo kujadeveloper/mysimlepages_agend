@@ -8,3 +8,4 @@ models/
 *.gguf
 *.safetensors
 site.html
+docker-data/
